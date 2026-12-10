@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peermake",
+  "version": "0.1.0",
+  "description": "Have PeerMake build, check, preview and host web apps from your own agent.",
+  "author": {
+    "name": "Kriptonio Technologies d.o.o.",
+    "email": "support@peermake.app",
+    "url": "https://peermake.app"
+  },
+  "homepage": "https://peermake.app",
+  "keywords": [
+    "web apps",
+    "hosting",
+    "previews",
+    "database",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PeerMake",
+        "shortDescription": "Build and host web apps",
+        "longDescription": "PeerMake builds and hosts web apps with their own database and sign-in. Connect it to your agent to list your apps, start new ones and hand your requests to PeerMake’s own agent, which builds and checks every change; your agent follows the work, answers its questions with you and shows you the preview. Publishing, secrets, custom domains and your users’ data are always approved by you on PeerMake. Your agent works only in the one workspace you pick when you connect it, and you can revoke it in Settings at any time. Needs a PeerMake account with a plan.",
+        "developerName": "Kriptonio Technologies d.o.o.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Build and change web apps",
+          "Show previews",
+          "Ask for approval to publish"
+        ],
+        "websiteURL": "https://peermake.app",
+        "supportURL": "https://peermake.app/docs/use-your-own-agent",
+        "privacyPolicyURL": "https://peermake.app/privacy",
+        "termsOfServiceURL": "https://peermake.app/terms",
+        "defaultPrompt": [
+          "List my PeerMake apps and what changed last.",
+          "Start a new PeerMake app from my description.",
+          "Show me the preview of my latest PeerMake app."
+        ],
+        "brandColor": "#0d9488",
+        "brandColorDark": "#2dd4bf",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
