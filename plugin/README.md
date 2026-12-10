@@ -1,6 +1,6 @@
 # PeerMake
 
-PeerMake builds and hosts web apps with their own database and sign-in. Connect it to your agent to list your apps, start new ones and hand your requests to PeerMake’s own agent, which builds and checks every change; your agent follows the work, answers its questions with you and shows you the preview. Publishing, secrets, custom domains and your users’ data are always approved by you on PeerMake. Your agent works only in the one workspace you pick when you connect it, and you can revoke it in Settings at any time. Needs a PeerMake account with a plan.
+PeerMake builds and hosts web apps with their own database and sign-in. Connect it to your agent to list your apps, start new ones and hand your requests to PeerMake’s own agent, which builds and checks every change; your agent follows the work, answers its questions with you and shows you the preview. Publishing, secrets, custom domains and your users’ data are always approved by you on PeerMake. Your agent works only in the one workspace you pick when you connect it, and you can revoke it in Settings at any time. Works with a free PeerMake account (cardless, 25 one-time credits, 1 app, private preview). Publishing and custom domains need a paid plan.
 
 Server address: `https://peermake.app/mcp` (remote MCP over streamable HTTP, with sign-in). The full guide: https://peermake.app/docs/use-your-own-agent
 
