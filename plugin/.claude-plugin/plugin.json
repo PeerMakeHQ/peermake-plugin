@@ -1,0 +1,24 @@
+{
+  "name": "peermake",
+  "displayName": "PeerMake",
+  "version": "0.1.0",
+  "description": "Have PeerMake build, check, preview and host web apps from your own agent.",
+  "author": {
+    "name": "Kriptonio Technologies d.o.o.",
+    "email": "support@peermake.app",
+    "url": "https://peermake.app"
+  },
+  "homepage": "https://peermake.app",
+  "keywords": [
+    "web apps",
+    "hosting",
+    "previews",
+    "database",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://peermake.app/docs/use-your-own-agent",
+  "supportUrl": "https://peermake.app/docs/use-your-own-agent",
+  "privacyPolicyUrl": "https://peermake.app/privacy",
+  "termsOfServiceUrl": "https://peermake.app/terms"
+}
