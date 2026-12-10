@@ -1,0 +1,17 @@
+{
+  "name": "peermake",
+  "owner": {
+    "name": "PeerMake",
+    "email": "support@peermake.app"
+  },
+  "plugins": [
+    {
+      "name": "peermake",
+      "source": "./plugin",
+      "description": "Hand a web app to PeerMake: its own agent builds, checks and hosts it with a private SQL database and sign-in.",
+      "version": "0.1.0",
+      "homepage": "https://peermake.app/docs/use-your-own-agent",
+      "keywords": ["web apps", "hosting", "database", "mcp"]
+    }
+  ]
+}
