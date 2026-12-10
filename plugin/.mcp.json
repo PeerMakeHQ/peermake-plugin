@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peermake": {
+      "type": "http",
+      "url": "https://peermake.app/mcp"
+    }
+  }
+}
