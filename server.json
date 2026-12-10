@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.peermakehq/peermake",
+  "title": "PeerMake",
+  "description": "Your agent asks PeerMake's agent to build and host a web app that has a SQL database and sign-in.",
+  "version": "0.1.0",
+  "websiteUrl": "https://peermake.app/docs/use-your-own-agent",
+  "repository": {
+    "url": "https://github.com/PeerMakeHQ/peermake-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://peermake.app/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peermake.app/mcp"
+    }
+  ]
+}
