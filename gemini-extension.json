@@ -1,0 +1,11 @@
+{
+  "name": "peermake",
+  "version": "0.1.0",
+  "description": "Hand a web app to PeerMake: its own agent builds, checks and hosts it with a private SQL database and sign-in.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "peermake": {
+      "httpUrl": "https://peermake.app/mcp"
+    }
+  }
+}
