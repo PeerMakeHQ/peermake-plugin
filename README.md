@@ -62,6 +62,6 @@ steps are in the [guide](https://peermake.app/docs/use-your-own-agent).
 - `plugin/`: the Claude Code plugin (`.claude-plugin/plugin.json`, `.mcp.json`) and the same plugin in the Agent Plugins format (`plugin.json`, `mcp.json`).
 - `.claude-plugin/marketplace.json`: a Claude Code marketplace with that one plugin.
 - `gemini-extension.json` and `GEMINI.md`: the Gemini CLI extension.
-- `server.json`: the entry in the official MCP Registry (`io.github.peermakehq/peermake`).
+- `server.json`: the entry in the official MCP Registry (`io.github.PeerMakeHQ/peermake`).
 
 This repository holds public listing files only. It contains no PeerMake source code.
